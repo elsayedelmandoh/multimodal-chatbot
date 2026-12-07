@@ -93,6 +93,4 @@ https://huggingface.co/spaces/elsayedelmandoh/multimodal-chatbot
 4. Push to your fork and open a pull request.
 
 ## Author
-Elsayed Elmandoh - NLP/LLM Engineer  
-LinkedIn: https://linkedin.com/in/elsayed-elmandoh-b5849a1b8/  
-X/Twitter: https://x.com/aangpy
+Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
