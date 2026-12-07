@@ -49,7 +49,8 @@ pip install -r requirements.txt
 - Real-time property analysis
 - Deployed & live for client ✅
 
-## 👤 Author
-Elsayed Elmandoh
-NLP Engineer | MSc AI @ Queen's University
-github.com/elsayedelmandoh
+## Author
+
+developed by
+
+* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
