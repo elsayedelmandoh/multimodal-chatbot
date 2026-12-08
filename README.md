@@ -11,6 +11,8 @@ pinned: false
 
 # Build and Deploy a Multimodal Chatbot
 
+**Live demo:** https://elsayedelmandoh-multimodal-chatbot.hf.space
+
 ## Table of Contents
 - [Overview](#overview)
 - [Project Structure](#project-structure)
